@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+    <update>
+        <name>Domain Redirect</name>
+        <description>Domain Redirect System plugin by Xavier Spirlet</description>
+        <element>domainredirect</element>
+        <type>plugin</type>
+        <folder>system</folder>
+        <version>1.1.6</version>
+        <infourl title="Domain Redirect - Joomla! Extensions Directory">https://extensions.joomla.org/extension/site-management/url-redirection/domain-redirect</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://f001.backblazeb2.com/file/extupdates/domainredirect-116.zip</downloadurl>
+        </downloads>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <sha256>d80989b31cd1dcfd6463fdb09e33ad03129df90bfe7795a016e03fac8233b328</sha256>
+        <maintainer>Xavier Spirlet</maintainer>
+        <maintainerurl>https://www.petitpoisson.be/</maintainerurl>
+        <section>Updates</section>
+        <targetplatform name="joomla" version="[3-5]\.[0-9]+"/>
+        <client>0</client>
+    </update>
+    <update>
+        <name>Domain Redirect</name>
+        <description>Domain Redirect System plugin by Xavier Spirlet</description>
+        <element>domainredirect</element>
+        <type>plugin</type>
+        <folder>system</folder>
+        <version>2.1.0</version>
+        <infourl title="Domain Redirect - Joomla! Extensions Directory">https://extensions.joomla.org/extension/site-management/url-redirection/domain-redirect</infourl>
+        <downloads>
+            <downloadurl type="full" format="zip">https://f001.backblazeb2.com/file/extupdates/domainredirect-210.zip</downloadurl>
+        </downloads>
+        <tags>
+            <tag>stable</tag>
+        </tags>
+        <sha256>6c45bd7ac3756f47fbdebf120f722ba4e3fea006699096a0da8b29f94e6eea8c</sha256>
+        <maintainer>Xavier Spirlet</maintainer>
+        <maintainerurl>https://www.petitpoisson.be/</maintainerurl>
+        <section>Updates</section>
+        <targetplatform name="joomla" version="(5|6)\.[0-9]+"/>
+        <php_minimum>8.1</php_minimum>
+        <client>0</client>
+    </update>
+</updates>

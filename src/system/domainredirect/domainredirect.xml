@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+        <name>plg_system_domainredirect</name>
+        <author>Xavier Spirlet</author>
+        <creationDate>November 2025</creationDate>
+        <copyright>Copyright (C) 2013-2025 Petitpoisson. All rights reserved.</copyright>
+        <license>GNU/GPLv3 http://www.gnu.org/licenses/gpl-3.0.html</license>
+        <authorEmail>xavier.spirlet@gmail.com</authorEmail>
+        <authorUrl>www.petitpoisson.be</authorUrl>
+        <version>2.1.0</version>
+        <description>PLG_SYSTEM_DOMAINREDIRECT_POSTINSTALL</description>
+        <namespace path="src">Joomla\Plugin\System\Domainredirect</namespace>
+        <files>
+                <folder plugin="domainredirect">services</folder>
+                <folder>src</folder>
+                <folder>language</folder>
+        </files>
+        <updateservers>
+            <server type="extension" name="Domainredirect updates">https://f001.backblazeb2.com/file/extupdates/domainredirect_update.xml</server>
+        </updateservers>
+        <config>
+                <fields name="params">
+ 
+                        <fieldset name="basic">
+                                <field name="target_domain" type="text"
+                                    default=""
+                                    label="PLG_SYSTEM_DOMAINREDIRECT_TARGETDOMAIN_LABEL"
+                                    size="255"
+                                    pattern="(?=.{1,253}$)(?!\-)([a-zA-Z0-9\-]{1,63}(?&lt;!\-)\.)+[a-zA-Z]{2,}"
+                                />
+                                <field name="landingpage" type="text"
+                                    default=""
+                                    label="PLG_SYSTEM_DOMAINREDIRECT_LANDINGPAGE_LABEL"
+                                    size="255"
+                                />
+                                <field name="notforadmin" type="radio"
+                                    default="1"
+                                    label="PLG_SYSTEM_DOMAINREDIRECT_NOTADMIN_LABEL"
+                                    layout="joomla.form.field.radio.switcher"
+                                >
+                                    <option value="1">JYES</option>
+                                    <option value="0">JNO</option>
+                                </field>
+                                <field name="debugmode" type="radio"
+                                    default="0"
+                                    label="PLG_SYSTEM_DOMAINREDIRECT_DEBUGMODE_LABEL"
+                                    layout="joomla.form.field.radio.switcher"
+                                >
+                                    <option value="1">JYES</option>
+                                    <option value="0">JNO</option>
+                                </field>
+
+                         </fieldset>
+ 
+                </fields>
+        </config>
+</extension>
