@@ -7,7 +7,7 @@
         <license>GNU/GPLv3 http://www.gnu.org/licenses/gpl-3.0.html</license>
         <authorEmail>xavier.spirlet@gmail.com</authorEmail>
         <authorUrl>www.petitpoisson.be</authorUrl>
-        <version>2.1.0</version>
+        <version>2.1.1</version>
         <description>PLG_SYSTEM_DOMAINREDIRECT_POSTINSTALL</description>
         <namespace path="src">Joomla\Plugin\System\Domainredirect</namespace>
         <files>
@@ -22,32 +22,49 @@
                 <fields name="params">
  
                         <fieldset name="basic">
-                                <field name="target_domain" type="text"
+                                <field 
+                                    name="target_domain" 
+                                    type="text"
                                     default=""
                                     label="PLG_SYSTEM_DOMAINREDIRECT_TARGETDOMAIN_LABEL"
+                                    description="PLG_SYSTEM_DOMAINREDIRECT_TARGETDOMAIN_DESC"
                                     size="255"
                                     pattern="(?=.{1,253}$)(?!\-)([a-zA-Z0-9\-]{1,63}(?&lt;!\-)\.)+[a-zA-Z]{2,}"
                                 />
-                                <field name="landingpage" type="text"
+                                <field 
+                                    name="landingpage" 
+                                    type="text"
                                     default=""
                                     label="PLG_SYSTEM_DOMAINREDIRECT_LANDINGPAGE_LABEL"
+                                    description="PLG_SYSTEM_DOMAINREDIRECT_LANDINGPAGE_DESC"
                                     size="255"
                                 />
-                                <field name="notforadmin" type="radio"
+                                <field 
+                                    name="notforadmin" 
+                                    type="radio"
                                     default="1"
                                     label="PLG_SYSTEM_DOMAINREDIRECT_NOTADMIN_LABEL"
                                     layout="joomla.form.field.radio.switcher"
                                 >
-                                    <option value="1">JYES</option>
                                     <option value="0">JNO</option>
+                                    <option value="1">JYES</option>
                                 </field>
-                                <field name="debugmode" type="radio"
+                                <field
+                                    name="notforadmin_warning"
+                                    type="note"
+                                    class="alert alert-warning"
+                                    description="PLG_SYSTEM_DOMAINREDIRECT_NOTADMIN_DESC"
+                                />
+                                <field 
+                                    name="debugmode" 
+                                    type="radio"
                                     default="0"
                                     label="PLG_SYSTEM_DOMAINREDIRECT_DEBUGMODE_LABEL"
+                                    description="PLG_SYSTEM_DOMAINREDIRECT_DEBUGMODE_DESC"
                                     layout="joomla.form.field.radio.switcher"
                                 >
-                                    <option value="1">JYES</option>
                                     <option value="0">JNO</option>
+                                    <option value="1">JYES</option>
                                 </field>
 
                          </fieldset>

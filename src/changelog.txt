@@ -1,3 +1,6 @@
+2.1.1
+- Minor packaging and language bugfix
+
 2.1.0
 - Full Joomla! 6 support
 - Bugfix

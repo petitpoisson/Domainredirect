@@ -30,12 +30,12 @@
         <version>2.1.0</version>
         <infourl title="Domain Redirect - Joomla! Extensions Directory">https://extensions.joomla.org/extension/site-management/url-redirection/domain-redirect</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://f001.backblazeb2.com/file/extupdates/domainredirect-210.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://f001.backblazeb2.com/file/extupdates/domainredirect-211.zip</downloadurl>
         </downloads>
         <tags>
             <tag>stable</tag>
         </tags>
-        <sha256>6c45bd7ac3756f47fbdebf120f722ba4e3fea006699096a0da8b29f94e6eea8c</sha256>
+        <sha256>4df8a8d35dffa9042fa130533e9e4441a4423a9d8036f980b8eee1b775953577</sha256>
         <maintainer>Xavier Spirlet</maintainer>
         <maintainerurl>https://www.petitpoisson.be/</maintainerurl>
         <section>Updates</section>
